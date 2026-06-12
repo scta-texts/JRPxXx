@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1 [Vat lat 1082 Transcription]</title>
+        <author ref="#Ripa">John of Ripa</author>
+        <editor ref="#jeffreycwitt">Jeffrey C. Witt</editor>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1 [Vat lat 1082 Transcription]</title>
+          <date when="2025-01-09">January 01, 2025</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref></p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-XJAjaj">Vat lat 1082</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0 
+          guidelines for a diplomatic edition.
+        </p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2025-01-09" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>  
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="148-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="JRPxXx-de470"><!-- Ripa distinction 9 question 1 -->
+        <!-- see also https://books.google.com/books?id=RaoAAAAAMAAJ&pg=PA691 
+        https://digi.vatlib.it/iiif/MSS_Vat.lat.1082/manifest.json
+        -->
+        <head xml:id="JRPxXx-de470-Hd1e95">Quaestio 1 [Vat lat 1082 Transcription]</head>
+        <head xml:id="JRPxXx-de470-Hd1e97" type="question-title">
+          Utrum generatio verbi divini instanti aeternitatis supersimplici mensuretur
+        </head>
+        <p xml:id="JRPxXx-de470-d1e100">
+          <lb ed="#V"/>Circa distinctionem 9am in qua magister investigat de aeterna 
+          <lb ed="#V"/>verbi generatione quaero istam quaestionem utrum generatio verbi divi<lb ed="#V"/>ni
+          instanti aeternitatis supersimplici mensuretur
+        </p>
+        <p xml:id="JRPxXx-de470-d1e109">
+          Et quod non 
+          <lb ed="#V"/>arguo 4r primo sic nulla est intelligibilis mensura quae sit supersimplex 
+          <lb ed="#V"/>et aeterna ultra suum instans indivisibiliter mensurans superaddit moram ymaginariam 
+          <lb ed="#V"/>sive conterminationem igitur nulla talis est supersimplex
+        </p>
+        <p xml:id="JRPxXx-de470-d1e119">
+          <pc type="pilcrow"/> 2o arguo sic ad idem nulla 
+          <lb ed="#V"/>potestas est mensura immensa simpliciter igitur nec supersimplex et aeterna consequentia patet 
+          <lb ed="#V"/>nam sicut quodlibet supersimplex esse est immensum esse ita quodlibet supersimplex  mensurare 
+          <lb ed="#V"/>est immensum et antecedens probo nam nulla mensura quantumcumque perfecta potest ex vi
+          <lb ed="#V"/>suae perfectionis coexistere simul vel diversis partibus temporis vel alicui 
+          <lb ed="#V"/>cui non existat alia igitur nulla habet maiorem immensitatem quam alia 
+          <lb ed="#V"/>igitur si non quaelibet est immensa nec aliqua
+        </p>
+        <p xml:id="JRPxXx-de470-d1e137">
+          <pc type="pilcrow"/> 3o arguo sic si aliqua talis mensura 
+          <lb ed="#V"/>sit possibilis quae sit sic supersimplex et aeterna sequitur quod ipsa est simpliciter prima mensura 
+          <lb ed="#V"/>et ab ipsa fluit causaliter omnis alia mensura essendi consequens videtur falsum nam 
+          <lb ed="#V"/>contradictionem videtur includere quod ab aliquo invariabiliter se habente immediate flu<lb ed="#V"/>at 
+          inesse ab variabile quidquid enim est immediatum principium mutabiliter essendi videtur 
+          <lb ed="#V"/>mutabile
+        </p>
+        <p xml:id="JRPxXx-de470-d1e153">
+          <pc type="pilcrow"/> 4o et ultimo arguo sic Si quaestio sit vera sequitur quod generare verbi 
+          <lb ed="#V"/>divini mensuratur instanti aeternitatis igitur tale generare est immutabiliter generare et 
+          <lb ed="#V"/>per consequens filius continuo generatur et numquam est perfecte genitus contra <ref xml:id="JRPxXx-de470-Rd1e161">determinationem ma<lb ed="#V"/>gistri 
+          in littera</ref>
+        </p>
+        <p xml:id="JRPxXx-de470-d1e167">
+          <pc type="pilcrow"/> Ad oppositum arguo nam pater generat verbum et non contingenter 
+          <lb ed="#V"/>sed necessario igitur patrem generare verbum est necessarie esse et per consequens immutabile et 
+          <lb ed="#V"/>aeternum esse
+        </p>
+        <p xml:id="JRPxXx-de470-d1e176">
+          <pc type="pilcrow"/> Item ad istam <del rend="expunctuation">fi</del> partem est fides ecclesiae sanctorum servare et ma<lb ed="#V"/>gister 
+          in littera
+        </p>
+        <p xml:id="JRPxXx-de470-d1e186">
+          circa istam quaestionem secundum difficultates 4or articulorum 4or formabuntur 
+          <lb ed="#V"/>articuli primus erit describere quid proprie est eternitas de qua nunc loquimur
+          <lb ed="#V"/><pc type="pilcrow"/> 2us erit numquid aeternitas ex vi suae immensitatis simul toti <unclear>tlului</unclear>
+          <lb ed="#V"/>primario temporis coexistat <pc type="pilcrow"/> 3us erit utrum aeternitas ut sic di<lb ed="#V"/>cat 
+          aliquid positivum <unclear>verum</unclear> sit origo et causa omnis alterius mensurae essendi 
+          <lb ed="#V"/><pc type="pilcrow"/> 4us et ultimus erit utrum tale instans aeternitatis generationem divini verbi proprie 
+          <lb ed="#V"/>ut mensurans
+        </p>
+        <p xml:id="JRPxXx-de470-d1e211">
+          <pc type="pilcrow"/> Quantum ad primum articulum doctores aliqui variantur
+          <lb ed="#V"/>et moderni et antiqui et aliqui <del rend="expunctuation">uno</del> uno modo et aliqui alio ipsam aeternitatem 
+          <lb ed="#V"/>describunt Inter ceteros aut antiquorum quos viderim ac etiam mo<lb ed="#V"/>dernorum 
+          descriptio <ref xml:id="JRPxXx-de470-Rd1e225"><name xml:id="JRPxXx-de470-Nd1e226">boetii</name> 5o de consolatione philosophae prosa ultima</ref> videtur 
+          validior et profundior <quote xml:id="JRPxXx-de470-Qd1e229" source="http://scta.info/resource/hy7y6y-d1e83-d1e316@61-70">Aeternitas inquit est interminabilis vitae tota simul et per<lb ed="#V"/>fecta 
+          possessio</quote> Sed ista descriptio secundum quod alii per ipsam concipiunt <del rend="expunctuation">est</del> 
+          <lb ed="#V"/>videtur minus sufficiens <pc type="punctus"/> nam si iuxta quod censuit aristoteles quaelibet intelligentia separa<lb ed="#V"/>ta 
+          esset per se necessaria esse ita quod a nullo alio dependeret extrinsece in essendo 
+          <lb ed="#V"/>cuiuslibet talis aeternitati vere <del rend="expunctuation">competit</del> competeret haec descriptio sed nulli tali compe<lb ed="#V"/>teret 
+          aeternitas primae intelligentiae ergo descriptio non est sufficiens
+        </p>
+        <p xml:id="JRPxXx-de470-d1e252">
+          deductio 
+          <lb ed="#V"/>patet etiam modo procedendi <name xml:id="JRPxXx-de470-Nd1e256">boethii</name> per hoc enim probat quod tempori non potest competere 
+          <lb ed="#V"/>vera aeternitas quoniam et si ut censuit aristoteles mundus non haberet initium 
+          <lb ed="#V"/>sui esse nec terminum ad hoc non esset iure aeternus Et ita in proposito 
+          <lb ed="#V"/>arguo nam et si ut censuit aristoteles secunda intelligentia esset per se necesse esse 
+          <lb ed="#V"/>adhuc non competeret sibi aeternitas primae intelligentiae sed descriptio data 
+          <pb ed="#V" n="148-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V"/>aeternitatis sibi competeret ergo etc prima pars patet nam iuxta varietatem 
+          <lb ed="#V"/>entium est varietas mensurarum et 2a pars satis patet nam aeternitas 
+          <lb ed="#V"/>cuiuslibet intelligentiae esset vitae interminabilis ut notum est et esset tota simul quoniam 
+          <lb ed="#V"/>non haberet potentialiter esse sed sicut talis entitas per se non sufficeret sibi ad 
+          <lb ed="#V"/>esse ita ad aeternae esse
+        </p>
+        <p xml:id="JRPxXx-de470-d1e283">
+          <pc type="pilcrow"/> Confirmatur nam per hoc aeternitas primae intelligentiae est tota
+          <lb ed="#V"/>simul quoniam essentia divina tali aeternitate mensurata ex se habet esse et ideo non habet fo<lb ed="#V"/>re 
+          vel praeterisse sed ita esset in proposito de qualibet tali intelligentia sequitur intentum
+        </p>
+        <p xml:id="JRPxXx-de470-d1e292">
+          <lb ed="#V"/><pc type="pilcrow"/> Forte dicetur hic quod quaelibet talis intelligentia eoipso quo esset per se necesse 
+          <lb ed="#V"/>esse esset invisa essentialiter et ideo haberet veram aeternitatem primae intelligentiae
+        </p>
+        <p xml:id="JRPxXx-de470-d1e300">
+          <pc type="pilcrow"/> contra nam
+          <lb ed="#V"/>istud nihil est ista enim dicerent aliqui beotio puta negantes creaturam posse esse 
+          <lb ed="#V"/>aeternam a parte <unclear>antecedentis</unclear> quod eo ips quo talis creatura esset aeterna esset deus sicut 
+          <lb ed="#V"/>de tali intelligentia et tum boetius ex illo impossibili arguit <unclear>s?oam</unclear> mensuram divinae 
+          <lb ed="#V"/>essentiae esse veram aeternitatem et ita in proposito utrumque 11 concessisset philosophus 
+          <lb ed="#V"/>et quod quaelibet intelligentia est per se necesse esse et quod aeternitas primae intelligentiae 
+          <lb ed="#V"/>est alia mensura ab aeternitate 2ae sicut <unclear>entitas</unclear> personae intelligentiae est alia
+        </p>
+        <p xml:id="JRPxXx-de470-d1e324">
+          <pc type="pilcrow"/> Sed for<lb ed="#V"/>te 
+          aliter hic dicetur scilicet quod licet 2a intelligentia sit per se necesse esse secundum viam 
+          <lb ed="#V"/>philosophi vera tamen citra prima est purus actus sed qualis est perfectionaliter formaliter per divinam 
+          <lb ed="#V"/>essentiam ut beatificam formam et ideo saltim conclusio ad haec nulla intelligentia citra primam 
+          <lb ed="#V"/>habet veram aeternitatem
+        </p>
+        <p xml:id="JRPxXx-de470-d1e338">
+          <pc type="pilcrow"/> Sed istum non solvit ad 11 est secundam intelligentiam
+          <lb ed="#V"/>esse aliud est ipsam esse beatam et alia mensura essendi correspondet utrique licet 
+          <lb ed="#V"/>ergo 2a intelligentia non <unclear>sicut</unclear> beata in instanti aeternitatis supersimplici et toto modo simul quoniam 
+          <lb ed="#V"/>sicut habet potentialiter quod sicut <unclear>beata</unclear><unclear> ista</unclear> in mensura non supersimplici sed potentiali tum in essen<lb ed="#V"/>do 
+          <del rend="expunctuation">bc</del> <unclear>subia?r</unclear> est prius alicuius et ideo mensura quae mensurat quae mensurat esse suum substantiale 
+          <lb ed="#V"/>est <unclear>in terminalis</unclear> quoniam nec habet principium nec fieret est et tota simul secundum philosophum quoniam
+          <lb ed="#V"/><unclear>ple?e</unclear> sufficit sibi ipsi et ideo nihil est sibi futurum vel praecedentium secundum tale esse
+        </p>
+        <p xml:id="JRPxXx-de470-d1e370">
+          <lb ed="#V"/><pc type="pilcrow"/> Ex hiis aut patet ulterius quod quidam doctores moderni volentes da<lb ed="#V"/>re 
+          descriptionem aeternitatis et fundantes se quasi super eodem processu <name xml:id="JRPxXx-de470-Nd1e377">boetii</name>
+          <lb ed="#V"/>male ipsam describunt dicit enim <name xml:id="JRPxXx-de470-Nd1e381">unus doctor</name> quod aeternitas est mensura impar<lb ed="#V"/>tibiliter 
+          et immutabiliter permanens actus simpliciter permanentis et sumit ibi impartibiliter secundum quod est 
+          <lb ed="#V"/>differentia distinctiva a tempore et immutabiliter prout distinguit ab aevo quod licet sicut 
+          <lb ed="#V"/>impartibile est tamen mutabile
+        </p>
+        <p xml:id="JRPxXx-de470-d1e391">
+          <pc type="pilcrow"/> Sed contra istam descriptionem potest argui sicut contra praecedentem 
+          <lb ed="#V"/>ipsa <unclear>ii</unclear> nedum competit intelligentiae separatae si ponatur per se necessarie esse
+          <lb ed="#V"/>iuxta viam philosophi et commentaris sed ponendo ipsas necessaria esse ab alio iuxta viam 
+          <lb ed="#V"/>avicennae cuiuslibet <unclear>ii</unclear> talis <del rend="strikethrough">intelligentia</del> intelligentiae mensura essendi est impartibilis et immutabilis 
+        </p>
+        <p xml:id="JRPxXx-de470-d1e410">
+          <lb ed="#V"/><pc type="pilcrow"/> Item quaelibet talis intelligentia secundum eum nedum quo ad esse substantiale sed quo ad qualiter 
+          <lb ed="#V"/>cum esse intrinsece est impartibilis et immutabilis et ideo descriptio data <unclear>iu?to</unclear> plus 
+          <lb ed="#V"/>deficit quam prima
+        </p>
+        <p xml:id="JRPxXx-de470-d1e422">
+          <pc type="pilcrow"/> Prima et si deus sicut naturaliter et necessario ageret ad extra quilibet ef<lb ed="#V"/>fectus 
+          immediate producens per ipsum haberet immutabiliter et invariabiliter esse sed non 
+          <lb ed="#V"/>ex hoc haberet esse aeternitatis divinae esset <unclear>ii</unclear> aeque ex se possibile esse <del rend="strikethrough">licet no ex 
+          <lb ed="#V"/>hoc haberet esse aeternitatis</del> et possibile non esse et <unclear>so?m</unclear> ab altero necesse esse sequitur 
+          <lb ed="#V"/>quod descriptio data est insufficiens
+        </p>
+        <p xml:id="JRPxXx-de470-d1e443">
+          <pc type="pilcrow"/> Quod alius doctor aliter ipsam de<lb ed="#V"/>scribit 
+          sic <pc type="punctus"/> sed reducit in idem
+        </p>
+        <p xml:id="JRPxXx-de470-d1e453">
+          <pc type="pilcrow"/> aeternitas est primi entis permanentia inva<lb ed="#V"/>rabilis 
+          et terminata et ponit li invariabilis pro differentia distinctiva a tempore 
+          <lb ed="#V"/>et interminata pro divina distinctiva ab aevo
+        </p>
+        <p xml:id="JRPxXx-de470-d1e462">
+          <pc type="pilcrow"/> Sed contra istam descriptionem 
+          <lb ed="#V"/>argui potest sicut contra praecedentem dico ergo aliter et describo aeternitatem pro<lb ed="#V"/>ut 
+          est mensura propria dei sic aeternitas est immensi entis permanentia impartibilis 
+          <lb ed="#V"/>supersimplex et prima
+        </p>
+        <p xml:id="JRPxXx-de470-d1e473">
+          <pc type="pilcrow"/> Ista descriptio probatur vera quoad primam partem videtur sufficienter 
+          <lb ed="#V"/>posita ex hoc quod iuxta varietatem entis est varietas mensurarum men<lb ed="#V"/>suram 
+          omnem esse <unclear>unigentiam</unclear> mensurato et ideo indescriptione mensurae oportet quod primo 
+          <lb ed="#V"/>ponatur mensuratum secundum id quod maxime differunt a quolibet alio essentialiter distincto huiusmodi 
+          <lb ed="#V"/>aut est <unclear>immensurabilitas</unclear> sui esse et ideo bene dicitur quod est immensus entis permanentia per illud 
+          <lb ed="#V"/>vero additur impartibilis distinguitur ab omni mensura <unclear>i??arabili</unclear> in suis partibus 
+          <lb ed="#V"/>cuius modi est tempus per illud vero quod additur supersimplex distinguitur ab omni mensura 
+          <lb ed="#V"/>essendi cuiuscumque entis citra immensum quoniam sicut nomen ens citra immensum 
+          <lb ed="#V"/>qualitercumque signatur per se necessarie est in fine simplicitatis nobilitatis et unitatis 
+          <lb ed="#V"/>ita nec sua mensura essendi habet supersimplex mensurae <pc type="virgula">/</pc> per 3am vero 
+          <lb ed="#V"/>partem et ultimam cum additur prima declaratur conditio cuiusdam priortatis
+          <cb ed="#V" n="b"/>
+          <lb ed="#V"/>perfectionis eiusdem ad omnes alias sicut enim terminum immensum esse potest esse primum 
+          <lb ed="#V"/>esse simpliciter et ideo in fine unitatis sit loca mensura sui esse potest habere huiusmodi 
+          <lb ed="#V"/><unclear>primitatem</unclear> mensurationis quae explicat immensurabilitatem immensurando <pc type="virgula">/</pc> Et sic patet 
+          <lb ed="#V"/>quod aeternitas divina ut per invariabiliter mensurae nec per immensurabiliter distinguitur essentialiter 
+          <lb ed="#V"/>ab aliis mensuris essendi <pc type="virgula">/</pc> sed ex hoc quod supersimplex et per se primo mensurat
+        </p>
+        <p xml:id="JRPxXx-de470-d1e530">
+          <lb ed="#V"/><pc type="pilcrow"/> Sed hic est ulterius advertendum quod secundum determinationem sanctorum 3a sunt maxime propria aeternitati 
+          <lb ed="#V"/>primum est sua supersimplicitas in mensurando qua nihil potentialitas a quale potest mensur<lb ed="#V"/>are 
+          sed solum quod est super simplex tale
+        </p>
+        <p xml:id="JRPxXx-de470-d1e540">
+          <pc type="pilcrow"/> 2m est sua universalitas in mensuarando 
+          <lb ed="#V"/>quoniam necessario eadem est quae mensura aliquam entitatem in esse et qualitercumque esse intrinsece 
+          <lb ed="#V"/>talis entitatis
+        </p>
+        <p xml:id="JRPxXx-de470-d1e549">
+          <pc type="virgula">/</pc> 3m est sua causalitas et origo <sic>principativa</sic> respectu aliarum 
+          <lb ed="#V"/>mensurarum omnis enim alia mensura essendi fluit ab ista causaliter et principiative
+          <lb ed="#V"/>
+        </p>
+        <p xml:id="JRPxXx-de470-d1e562">
+          <pc type="pilcrow"/> prima conditio probatur nam sicut solum immensum esse est supersimplex esse est ista sola mensura esse 
+          <lb ed="#V"/><unclear>divini</unclear> supersimpliciter mensurat
+        </p>
+        <p xml:id="JRPxXx-de470-d1e570">
+          <pc type="virgula">/</pc> 2a conditio probatur nam nullum supersimplex potest habere qualitercumque 
+          <lb ed="#V"/>mutabiliter vel potentialiter aliqualiter esse intrinsece igitur mensura aeternitatis divinae nullum aliqualiter esse 
+          <lb ed="#V"/>in deo potest non mensurare ita quod eo ipso <del rend="strikethrough">quo</del> quo mensurat divinum esse mensurat 
+          <lb ed="#V"/>etiam qualitercumque esse ipsius dei non est sic de quacumque alia mensura etiam ficta secundum <name xml:id="JRPxXx-de470-Nd1e585">philosophum</name> 
+          <lb ed="#V"/>licet enim quaelibet intelligentia separata esset per se necessaria esse nullius tamen circa primum qualiter<lb ed="#V"/>cumque 
+          esse mensuraretur eadem mensura nam alia esset mensura sui essentialis esse alia sui beati 
+          <lb ed="#V"/>esse et in hoc potest glossari boethius in sua descriptione cum dicit quod aeternitas est tota simul 
+          <lb ed="#V"/>et perfecta possessio ita quod accipit ibi perfectam possessionem non solum prout includit 
+          <lb ed="#V"/>esse essentiale verum etiam qualitercumque esse perfectum rei et isto modo mensura 2ae intelligentiae 
+          <lb ed="#V"/>quae mensurat suum beatum esse non est tota simul quoniam sicut talis intelligentia non habet ex 
+          <lb ed="#V"/>se sed ab alio beatae esse illa talis mensura non habet ex se quod mensuret taliter esse 
+          <lb ed="#V"/>et ideo non dicitur tota simul cui non a se inest quod est sed ab alio formaliter et principiative
+        </p>
+        <p xml:id="JRPxXx-de470-d1e605">
+          <!-- exerpted by plaoul http://scta.info/resource/l58-tdrnpa -->
+          <lb ed="#V"/><pc type="pilcrow"/> 3a vero conditio patet ex doctrina sanctorum unde <ref xml:id="JRPxXx-de470-Rd1e612">dionysius in libro de divinis nominibus capitulo 5o</ref> 
+          <lb ed="#V"/>vocat aeternitatem divinam <quote xml:id="JRPxXx-de470-Qd1e616" source="http://scta.info/resource/KJde3s-d1e120-d1e114@16-39" type="paraphrase">saeculum temporum et mensuram saeculorum</quote> quoniam ipsa causaliter derivat 
+          <lb ed="#V"/>omne saeculum unde commentator linconiensis ad istum intellectum illum passum exponit 
+          <lb ed="#V"/>ipse inquit deus est saeculum saeculorum id est aeternitas ex qua sunt saecula
+        </p>
+        <p xml:id="JRPxXx-de470-d1e625">
+          <!-- exerpted by plaoul http://scta.info/resource/l58-tdrnpa -->
+          <pc type="pilcrow"/> Item venerabilis anselmus 
+          <lb ed="#V"/>in suo proslogio capitulo 20 dicit ipsam esse <quote xml:id="JRPxXx-de470-Qd1e633">saeculum saeculorum inquantum propter indivisibilem uni<lb ed="#V"/>tatem
+          saecula vero propter interminabilem immensitatem</quote> <pc type="virgula">/</pc> Et ibi etiam ponit quod ipsa est causaliter omnia 
+          <lb ed="#V"/>saecula et ideo est ante et ultra saecula
+        </p>
+        <p xml:id="JRPxXx-de470-d1e645">
+          <!-- exerpted by plaoul http://scta.info/resource/l58-tdrnpa -->
+          <pc type="pilcrow"/> Item <name xml:id="JRPxXx-de470-Nd1e651">beatus augustinus</name> profundus indagator in hac materia <ref xml:id="JRPxXx-de470-Rd1e653">10 confessionum in fine</ref> dicit quod <quote xml:id="JRPxXx-de470-Qd1e655" source="http://scta.info/resource/aconf-l11-d1e168@137-147">stans dicit omnia et futura et praeterita tempora
+          <lb ed="#V"/>non futura nec praeterita aeternitatis</quote>
+        </p>
+        <p xml:id="JRPxXx-de470-d1e661">
+          <pc type="pilcrow"/> Et ex hiis luculenter apparet quod maxime 
+          <lb ed="#V"/>proprie divina aeternitas dicitur simplex et una sicut enim unitas habet in se simplicitatem et 
+          <lb ed="#V"/>primitatem et immensitatem in causando omnem numerum ita deus maxime proprie unitas est 
+          <lb ed="#V"/>ratione huius triplicis conditionis et per consequens cum mensura sit eiusdem naturae in mensurando 
+          <lb ed="#V"/>cum suo proprio mensurato sequitur quod mensurae divinae competit summe proprie ista triplex 
+          <lb ed="#V"/>conditio et per consequens conditio et proprietas unitatis sic ergo ex his dictis con<lb ed="#V"/>cludi 
+          potest evidenter descriptio et natura aeternitatis et quo modo ipsa differet ab omnibus aliis 
+          <lb ed="#V"/>mensuriis
+        </p>
+        <p xml:id="JRPxXx-de470-d1e682">
+          <pc type="pilcrow"/> Nunc ergo ex praemissis de notificatione aeternitatis elici possunt aliqua corollaria
+        </p>
+        <p xml:id="JRPxXx-de470-d1e687">
+          <lb ed="#V"/>primum est quod si instans temporis caperet esse fixum non ex hoc haberet im<lb ed="#V"/>mensitatem 
+          aeternitatis probatur nam et si sic haberet esse fixum quod mensurabile per ipsum 
+          <lb ed="#V"/>esset necessarie esse sicut tale mensuratum non ex hoc haberet immensum esse intensive ita 
+          <lb ed="#V"/>nec immensum esse durative sua mensura contra multos qui dicunt quod instans temporis si esset 
+          <lb ed="#V"/>fixum <sic>non</sic> esset instans aeternitatis
+        </p>
+        <p xml:id="JRPxXx-de470-d1e703">
+          <pc type="pilcrow"/> 2m corellarium instans aeternitatis in infinitum est in<lb ed="#V"/>divisibilius
+          et supersimplicius instanti temporis probatur primo quia tale instans in infinitum supersimplicius 
+          <lb ed="#V"/>et actualius mensuraret quam instans temporis <pc type="pilcrow"/>secundo quia qualitercumque divisibiliter mensurare est 
+          <lb ed="#V"/>originaliter a mensura indivisibili ergo omnis mensura a qua fluit alia indivisibilius mensurat 
+          <lb ed="#V"/>quam altera sed instans temporis fluit ab instanti aeternitatis ergo etc
+        </p>
+        <p xml:id="JRPxXx-de470-d1e719">
+          <pc type="pilcrow"/> 3m corellarium 
+          <lb ed="#V"/>qualitercumque esse in instanti aeternitatis est indivisibilius sic esse quam qualitercumque esse in instanti 
+          <lb ed="#V"/>temporis patet ex praecedenti corollario
+        </p>
+        <p xml:id="JRPxXx-de470-d1e728">
+          <pc type="pilcrow"/> 4m corellarium evidentius contradictionem includit 
+          <lb ed="#V"/>contradictoria simul vel successive unificari in instanti aeternitatis quam in instanti temporis probatur nam 
+          <lb ed="#V"/>indivisibilius mensurat instans aeternitatis quam instans temporis sed ratione indivisibilitatis essen<lb ed="#V"/>di 
+          repugnat instans temporis mensuratae duo contradictoria ergo hoc multo magis re<lb ed="#V"/>pugnat 
+          in instanti aeternitatis et sic patet contradictio instantis aeternitatis quod supersimplex et 
+          <lb ed="#V"/>indivisibile est Et eodem modo ipsa aeternitas nam aeternitas non includit plura instantia ymag<lb ed="#V"/>inaria 
+          vel realia aliter aeternitas esset aliquo modo divisibilis realiter vel ymaginarie
+        </p>
+        <!-- article 2 -->
+        <p xml:id="JRPxXx-de470-d1e749">
+          <pb ed="#V" n="149-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V"/>Secundus articulus est iste utrum aeternitas ex vi suae immensitatis 
+          <lb ed="#V"/>toti fluxui temporis coexistat pro cuius declaratione pono aliquas conclusiones; 
+          <lb ed="#V"/>prima conclusio sit ista <pc type="virgula">/</pc> Ex hoc quod aeternitas continue alteri et alteri 
+          <lb ed="#V"/>instanti temporis coexistat nulla in ipsa mutabilitas sequeretur probatur nam quod 
+          <lb ed="#V"/>aliquid noviter sit praesens alicui postquam non fuit pervenire potest per solum mutationem 
+          <lb ed="#V"/>in altero sicut patet si alicui puncto fixo continue correspondeat alius et alius punctus 
+          <lb ed="#V"/>libere mote sed tempus est in continuo fluxu igitur ex hoc quod aeternitas continuo alteri et 
+          <lb ed="#V"/>alteri instanti temporis coexistit nulla potest in ipso concludi mutatio 
+        </p>
+        <p xml:id="JRPxXx-de470-d1e776">
+          <pc type="pilcrow"/>2a conclusio divina 
+          <lb ed="#V"/>aeternitas non plus ex vi suae immensitatis simul diversis instantibus temporis coexistat 
+          <lb ed="#V"/>quam aevum vel quaevis alia durativa mensura probatur primo sic nam omnis immensitas 
+          <lb ed="#V"/>durativa immensitatis provenit ex immensitate intensiva <unclear>divinae</unclear> entitas sed non plus divina 
+          <lb ed="#V"/>essentia ex sua immensitate essendi vel causandi potest similitatem diversis instantibus terminis 
+          <lb ed="#V"/>respectu suae immensitatis quam ydemptitatem diversis gradibus essendi in latitudine entis 
+          <lb ed="#V"/>igitur sicut divina causalitas non respicit ydemptficationem diversarum graduum ita nec similitatem 
+          <lb ed="#V"/>diversarum instantium ad ipsam aeternitatem
+        </p>
+        <p xml:id="JRPxXx-de470-d1e798">
+          <pc type="pilcrow"/> 3o arguo sic si divina aeternitas ex vi suae immen<lb ed="#V"/>sitatis 
+          simul coexistit toti fluxui ymaginario temporis cum qualibet mensura citra aeter<lb ed="#V"/>nitatem 
+          derivetur ab ipsa causaliter et secundum quod una est perfectior alia magis participat 
+          <lb ed="#V"/>esse et naturam aeternitatis sequitur quod possibile est aliquam mensuram citra aeternitatem simul coexi<lb ed="#V"/>stere 
+          diversis instantibus temporis et si sic sequitur quod aliqua mensura creata potest simul 
+          <lb ed="#V"/>coexistere diversis instantibus puta praesenti praeterito et futuro quod notum est esse impossibile
+        </p>
+        <p xml:id="JRPxXx-de470-d1e814">
+          <lb ed="#V"/><pc type="pilcrow"/> Confirmatur nam sicut una entitas creata potest participare magis immensitatem divinam 
+          <lb ed="#V"/>quoad ubi quam alia constat enim quod intelligentia creata perfectior est magis  illimitata 
+          <lb ed="#V"/>essentialiter quoad ubi diffinitivum quam alia ita correspondenter mensura creata perfectior potest 
+          <lb ed="#V"/>magis participare esse aeternitatis ergo si aeternitas ex vi suae immensitatis potest simul
+          <lb ed="#V"/>esse praesens toti fluxui ymaginario temporis infiniti sicut toti vacuo ymaginario 
+          <lb ed="#V"/>infinito sequitur quod sicut creatura perfectior ex hoc quod magis participat essentiae divinae magis est 
+          <lb ed="#V"/>illimitata localiter et maiori loco potest simul coexistere tota sic mensura essendi per<lb ed="#V"/>fectior 
+          potest simul maiori parti temporis coexistere
+        </p>
+        <p xml:id="JRPxXx-de470-d1e835">
+          <pc type="pilcrow"/> 3o arguo sic si divina aeterni<lb ed="#V"/>tas 
+          etc et nulla mensura creabilis vel creata potest simul diversis instantibus coexistere 
+          <lb ed="#V"/>sequitur quod quaelibet creata mensura indivisibilis participat esse durativum aeternitatis consequentia patet 
+          <lb ed="#V"/>nam nulla potest coexistere simul nisi instanti temporis sed consequens est falsum constat enim 
+          <lb ed="#V"/>quod ab aeternitate possunt diversae mensurae profluere magis vel minus perfecte in mensurando 
+          <lb ed="#V"/>Confirmatur tota deductio nam si nulla data essentia posset simul coexistere nisi puncto 
+          <lb ed="#V"/>quaelibet esset aequae illimitata cum altera quoad ubi diffinitivum et aeque indivisibiliter participaret 
+          <lb ed="#V"/>esse immensum illimitationis localis divinae sed in proposito tu ponis quod divina aeternitas 
+          <lb ed="#V"/>ex vi suae immensitatis simul coexistit toti ymaginario tempori igitur secundum quod men<lb ed="#V"/>sura 
+          posset maiori vel minor parti <sic>terminis</sic> simul coexistere esset magis vel minus il<lb ed="#V"/>limitata 
+          quoad esse mensurae ergo si nulla citra aeternitatem potest coexistere ma<lb ed="#V"/>iori 
+          parti temporis quam alia sed quaelibet soli instanti temporis sequitur quod quaelibet aeque indivisibiliter 
+          <lb ed="#V"/>participat esse aeternitatis quod erat probandum
+        </p>
+        <p xml:id="JRPxXx-de470-d1e868">
+          <pc type="pilcrow"/> 4o arguo sic sit <c>b</c> aliquod instans temporis 
+          <lb ed="#V"/>futuri tunc quaero aut <c>b</c> habet esse per comparationem ad aeternitatem vel non si sic 
+          <lb ed="#V"/>cum <c>b</c> non habeat esse in comparatione ad causam 2am sequitur quod <c>b</c> ex ut immensi<lb ed="#V"/>tatis 
+          diem habet esse plus in comparatione ad aeternitatem quam ad aliam mensuram creatam
+        </p>
+        <p xml:id="JRPxXx-de470-d1e889">
+          <lb ed="#V"/><pc type="pilcrow"/> Sed contra nam vis aeternitatis immensitatis ut sic vel efficit inesse igitur nec aliquid 
+          <lb ed="#V"/>quod nunc non est per respectum ad aeternitatem habet esse consequentia patet et antecedens probo nam aliter 
+          <lb ed="#V"/>ita pure posse esse haberent esse per respectum ad aeternitatem sicut fore vel fuisse 
+          <lb ed="#V"/>cum fore pro ut distinguitur contra esse non plus habeat esse quam purum possibile
+        </p>
+        <p xml:id="JRPxXx-de470-d1e901">
+          <pc type="pilcrow"/> Item 
+          <lb ed="#V"/>dato opposito sequitur quod quodlibet fuisse vel fore habet similaritatem respectu aeternitatis 
+          <lb ed="#V"/>et si sic igitur vel deus nullam habet libertatem contradictionis ad extra vel aliquod 
+          <lb ed="#V"/>praeteritum influxum temporis potest facere non fuisse
+        </p>
+        <p xml:id="JRPxXx-de470-d1e912">
+          <pc type="pilcrow"/> Confirmatur nam adam
+          <lb ed="#V"/>fuisse non habet fuisse sed praecise esse respectu aeternitatis aut igitur aeternitatis contingenter 
+          <lb ed="#V"/>respicit praesens mutabile vel  non si sic igitur adam fuisse quod est sibi praesens et 
+          <lb ed="#V"/>mutabile in tempore contingenter respicitur ab aeternitate et per consequens deus potest facere 
+          <lb ed="#V"/>adam non fuisse si non igitur deus vel potest agere contingenter ad extra ex 
+          <lb ed="#V"/>quo omne futurum in tempore est sibi praesentaneum
+        </p>
+        <p xml:id="JRPxXx-de470-d1e928">
+          <pc type="pilcrow"/> praeterea sicut dicetur infra 3 distinctione 
+          <lb ed="#V"/>sententiarum ideo deus non potest facere adam non fuisse non quia per praeteritionem deus 
+          <lb ed="#V"/>non desinit habere rationem causabilem respectu adam fuisse sed quia huiusmodi ratio causalis divina
+          <cb ed="#V" n="b"/>
+          <lb ed="#V"/>desinit habere
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>
