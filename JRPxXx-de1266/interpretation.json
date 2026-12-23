@@ -1,0 +1,1818 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-23T04:24:10Z",
+    "model": "claude-opus-5-6",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "615465f8e9a818599ea871df8b25d61293234974",
+    "generation_method": "hierarchical",
+    "source_file": "cod-XJAjaj_JRPxXx-de1266.xml"
+  },
+  "JRPxXx-de1266": {
+    "summary": "Ripa argues that the divine essence alone is immense in respect of place. Imaginary space is real as a possibility and infinite, and God is present to all of it; but his immensity does not consist in this, as a recent doctor held, since a creature could be so present. God is prior to all place and its ground, is properly only in himself, and contains and exceeds all of it immensely. He is immensely intimate to every place, and so grace makes him not more intimate but present by a new action, in his own being and not only in a gift. With Scotus, God's presence cannot be proved from the need of an agent to be where it acts.",
+    "claims": [
+      "The divine essence alone is by nature immense in respect of place.",
+      "God is prior to all real and imaginary place and is properly only in himself.",
+      "God's immensity immensely exceeds infinite imaginary place.",
+      "Sanctification does not make God more intimate to the creature.",
+      "God's action does not of itself make him present to its term."
+    ],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "omnipresence of God",
+      "intimacy of God to creatures",
+      "sanctification",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e109",
+        "JRPxXx-de1266-Dd1e128",
+        "JRPxXx-de1266-Dd1e311",
+        "JRPxXx-de1266-Dd1e355",
+        "JRPxXx-de1266-Dd1e1455",
+        "JRPxXx-de1266-Dd1e1904",
+        "JRPxXx-de1266-Dd1e2236",
+        "JRPxXx-de1266-Dd1e2886"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e109": {
+    "summary": "On d. 37, where Lombard treats how God's essence is in all creatures, asks whether the divine essence alone is by nature immense in respect of place.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "omnipresence of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "JRPxXx-de1266-Dd1e128": {
+    "summary": "Four arguments that God is not immense in respect of place, from imaginary vacuum, from presence to a finite place, from grace and from action, against Lombard's statement that he is.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "grace",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "principal arguments",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e133",
+        "JRPxXx-de1266-d1e180",
+        "JRPxXx-de1266-d1e212",
+        "JRPxXx-de1266-d1e234",
+        "JRPxXx-de1266-d1e274"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e133": {
+    "summary": "Argument 1 against: the ground would be that God is in an infinite imaginary vacuum beyond the heaven. But this no more measures his immensity than infinite imaginary time measures his eternity.",
+    "claims": [],
+    "concepts": [
+      "imaginary space",
+      "divine immensity",
+      "eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e109"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e180": {
+    "summary": "Argument 2: local immensity, like an immense degree, is single and indivisible, and so God would be immense in every imaginary place; but it seems contradictory that something be immense by being present to a place a foot long.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "imaginary space"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e109"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e212": {
+    "summary": "Argument 3: God can become more intimately present to a thing than he is, since he can be by grace in one in whom he was only by nature; so he is not immense.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e109"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e234": {
+    "summary": "Argument 4: God can act where he does not act, and so can be where he is not, since action is not distant from its power or its term. And before the world he was nowhere, as nothing was made by him; so he acts somewhere before he is there.",
+    "claims": [],
+    "concepts": [
+      "action at a distance",
+      "omnipresence of God",
+      "creation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e109"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e274": {
+    "summary": "On the contrary: Lombard says that God's nature alone, by its immensity, is nowhere absent, without place and uncircumscribed. In support, if God were not immense and were indifferent to every place, he would be movable, against his simplicity and actuality.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "divine immutability",
+      "divine simplicity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e133"
+      ]
+    }
+  },
+  "JRPxXx-de1266-Dd1e311": {
+    "summary": "Divides the question into four articles that match the four arguments.",
+    "claims": [],
+    "concepts": [
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "division of the question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e316"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e316": {
+    "summary": "Divides the question into four articles matching the arguments: whether an infinite imaginary vacuum can equal God's immensity; whether there can be more and less intimacy to the same place, and whether God's is immense to each; whether his presence by grace is a greater intimacy; and whether his presence can be inferred from his action.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "intimacy of God to creatures",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e133",
+        "JRPxXx-de1266-d1e180",
+        "JRPxXx-de1266-d1e212",
+        "JRPxXx-de1266-d1e234"
+      ]
+    }
+  },
+  "JRPxXx-de1266-Dd1e355": {
+    "summary": "Asks whether infinite imaginary space can equal God's immensity, and denies it. A creature is in place dependently and movably, but God is prior to all place, real and imaginary, which has its measure from him. Imaginary place is defended as the possibility of real place. God is present to all of it and immensely exceeds it, and alone cannot be circumscribed.",
+    "claims": [
+      "God's immensity is prior to all real and imaginary place and is in a way its cause.",
+      "Imaginary place is nothing positive but is the possibility of real place.",
+      "God's immensity immensely exceeds the infinity of all imaginary place.",
+      "God alone is uncircumscribable."
+    ],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "place",
+      "local motion",
+      "circumscription"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e365",
+        "JRPxXx-de1266-d1e375",
+        "JRPxXx-de1266-d1e460",
+        "JRPxXx-de1266-d1e489",
+        "JRPxXx-de1266-d1e521",
+        "JRPxXx-de1266-d1e670",
+        "JRPxXx-de1266-d1e678",
+        "JRPxXx-de1266-d1e693",
+        "JRPxXx-de1266-d1e738",
+        "JRPxXx-de1266-d1e757",
+        "JRPxXx-de1266-d1e772",
+        "JRPxXx-de1266-d1e824",
+        "JRPxXx-de1266-d1e846",
+        "JRPxXx-de1266-d1e880",
+        "JRPxXx-de1266-d1e907",
+        "JRPxXx-de1266-d1e947",
+        "JRPxXx-de1266-d1e975",
+        "JRPxXx-de1266-d1e1009",
+        "JRPxXx-de1266-d1e1018",
+        "JRPxXx-de1266-d1e1033",
+        "JRPxXx-de1266-d1e1052",
+        "JRPxXx-de1266-d1e1063",
+        "JRPxXx-de1266-d1e1106",
+        "JRPxXx-de1266-d1e1116",
+        "JRPxXx-de1266-d1e1135",
+        "JRPxXx-de1266-d1e1159",
+        "JRPxXx-de1266-d1e1191",
+        "JRPxXx-de1266-d1e1215",
+        "JRPxXx-de1266-d1e1236",
+        "JRPxXx-de1266-d1e1249",
+        "JRPxXx-de1266-d1e1333",
+        "JRPxXx-de1266-d1e1362",
+        "JRPxXx-de1266-d1e1440"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e365": {
+    "summary": "Proposes to ask first whether anything can coexist, by natural or supernatural power, with the whole infinite imaginary vacuum, and then the main point.",
+    "claims": [],
+    "concepts": [
+      "imaginary space"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e316"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e375": {
+    "summary": "Presupposes that every created essence is determined to some definite 'where', and the less so the more perfect it is, since to coexist whole with a greater place and each of its parts is a greater perfection. This concerns definitive and not circumscriptive place, which belongs to things with quantity. God's coexistence cannot be of this kind.",
+    "claims": [
+      "Every created essence is determined to a finite definitive place.",
+      "The more perfect a created essence, the greater the place with which it can coexist."
+    ],
+    "concepts": [
+      "definitive place",
+      "created essence",
+      "perfection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e365"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e460": {
+    "summary": "Every coexistence natural to a creature is preceded by a power to move to it, so that a creature is by nature movable, even if it could be everywhere; God's presence is not like this. Some none the less think that both are present in the same way, of which the first is negative, mere non-distance from a place.",
+    "claims": [
+      "Every creature is by nature movable in place."
+    ],
+    "concepts": [
+      "local motion",
+      "presence",
+      "indistance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e375"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e489": {
+    "summary": "The other way, as some imagine it, is positive. But non-distance, being a relation, puts nothing positive in either thing. The two coexistences still differ, since a creature's presence is or can be the term of a prior motive power, and God's is not.",
+    "claims": [
+      "A creature's presence is or can be the term of a power to move, but God's is not."
+    ],
+    "concepts": [
+      "presence",
+      "relation",
+      "local motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e460"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e521": {
+    "summary": "Explains the difference. A creature can come to coexist with a greater or smaller place by its own change alone, with no change in the imaginary place; an angel could move even if God destroyed all else. For a presence to be immovable, the place must depend on it and not the other way round. So it is with God: as his degree of being is prior to every positive and imaginable latitude of being, so his immensity is prior to every imaginary distance and in a way its cause. God is present as making the place to be of such a size; a creature is present as presupposing it.",
+    "claims": [
+      "God's immensity is prior to all real and imaginary place and is in a way its cause.",
+      "A creature's presence presupposes the place, but God's presence grounds it.",
+      "What is naturally prior to all place cannot move in place."
+    ],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "causal priority",
+      "latitude of being",
+      "local motion",
+      "presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e489"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e670": {
+    "summary": "First conclusion: a creature is in real or imaginary place dependently, since its being there is the term of some prior power, its own or God's.",
+    "claims": [
+      "A creature is in place only dependently."
+    ],
+    "concepts": [
+      "place",
+      "local motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e521"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e678": {
+    "summary": "Second: the place, real or imaginary, is prior to the creature's being in it, since motion presupposes the site.",
+    "claims": [
+      "Place is prior to a creature's being in it."
+    ],
+    "concepts": [
+      "place",
+      "local motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e521"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e693": {
+    "summary": "Third: God is properly in no real or imaginary place, but only in himself, being naturally prior to all place. Cites Augustine to Dardanus and in the 83 Questions: things are in God rather than he anywhere.",
+    "claims": [
+      "God is properly in no place but only in himself."
+    ],
+    "concepts": [
+      "omnipresence of God",
+      "divine immensity",
+      "place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e521"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e738": {
+    "summary": "Fourth: that God is present to a place is prior to the place's being, since his immensity is the cause of every imaginary site.",
+    "claims": [
+      "God's presence to a place is prior to the being of the place."
+    ],
+    "concepts": [
+      "presence",
+      "divine immensity",
+      "causal priority"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e521"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e757": {
+    "summary": "Compares this with God's knowledge: as God's knowing that a thing is comes before its being, because it causes it, so does his presence to a thing.",
+    "claims": [
+      "God is present to a thing before the thing is, as he knows it before it is."
+    ],
+    "concepts": [
+      "divine knowledge",
+      "presence",
+      "divine causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e738"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e772": {
+    "summary": "Fifth: if God came to coexist with some imaginary site, no change would follow in him, but only the site's coming from him, just as he is present without change to a new real place. This holds although every imaginary site is in fact eternal.",
+    "claims": [
+      "No change in God follows from his coming to be present to a place."
+    ],
+    "concepts": [
+      "divine immutability",
+      "presence",
+      "imaginary space"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e693",
+        "JRPxXx-de1266-d1e738"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e824": {
+    "summary": "Sixth: when a creature comes to be in some imaginary site, a local change in it does follow, because it is there properly and dependently.",
+    "claims": [
+      "A creature's coming to be in a new imaginary place is a change in the creature."
+    ],
+    "concepts": [
+      "local motion",
+      "imaginary space"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e670"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e846": {
+    "summary": "Raises the doubt that imaginary place is nothing but a fiction of the mind. Those who say so must hold that there is no place but a real one, and first, that an angel, if it existed alone, would be nowhere or only in itself.",
+    "claims": [],
+    "concepts": [
+      "imaginary space",
+      "angels",
+      "fiction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e521"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e880": {
+    "summary": "Second consequence: such an angel could not move, since it could not change its site, nor could God move the world in a straight line if he created nothing else, which was condemned at Paris.",
+    "claims": [
+      "To deny imaginary space implies that God could not move the world in a straight line."
+    ],
+    "concepts": [
+      "imaginary space",
+      "local motion",
+      "Condemnation of 1277"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e846"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e907": {
+    "summary": "Third: one at rest would move if what surrounds him kept changing, and one moving nearer to a fixed point would not move if what surrounds him stayed the same.",
+    "claims": [],
+    "concepts": [
+      "local motion",
+      "place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e846"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e947": {
+    "summary": "Fourth: two things at any distance could come together by the destruction of what lies between, without either moving. These consequences are not intelligible.",
+    "claims": [
+      "Distance does not depend on a real body in between."
+    ],
+    "concepts": [
+      "distance",
+      "imaginary space"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e846"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e975": {
+    "summary": "Answers that imaginary place, though nothing positive, is a possibility of real place, and that to be in it or be distant in it can be the term of a real local change. As an angel's finite power is why it coexists with only so much real place, so in a vacuum it would be why it coexists with only so much of that.",
+    "claims": [
+      "Imaginary place is nothing positive but is the possibility of real place."
+    ],
+    "concepts": [
+      "imaginary space",
+      "possibility",
+      "angels"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e846",
+        "JRPxXx-de1266-d1e521"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1009": {
+    "summary": "Imaginary place is to be posited for the same reason as an imaginary latitude of degrees; neither is something positive, but the possibility of it.",
+    "claims": [],
+    "concepts": [
+      "imaginary space",
+      "latitude of being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e975"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1018": {
+    "summary": "Passes to the second point, how great God's local immensity is.",
+    "claims": [],
+    "concepts": [
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e365"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1033": {
+    "summary": "First conclusion: God is really present to an infinite imaginary vacuum outside the heaven. All theologians would grant it if this were a real place; so if it is denied, the reason is that nothing can be present to a vacuum.",
+    "claims": [
+      "God is really present to an infinite imaginary vacuum beyond the heaven."
+    ],
+    "concepts": [
+      "imaginary space",
+      "omnipresence of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1018"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1052": {
+    "summary": "Rejects this reason: it would prove equally that no creature can be present to a vacuum, and that neither an angel nor the world can be moved outside the world, with all the consequences just shown.",
+    "claims": [],
+    "concepts": [
+      "imaginary space",
+      "local motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1033",
+        "JRPxXx-de1266-d1e880"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1063": {
+    "summary": "Second proof: God can be in such a place, and so is there now, or he would change, or some imaginary place would be possible that did not exist. If a real body were needed for his presence, he would have been nowhere before the world.",
+    "claims": [
+      "God's presence to a place does not depend on a real body's being there."
+    ],
+    "concepts": [
+      "imaginary space",
+      "divine immutability"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1033"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1106": {
+    "summary": "Third: an infinite intelligence, if there were one, could be present to an infinite imaginary vacuum; so God no less, though not by a prior motive power.",
+    "claims": [],
+    "concepts": [
+      "imaginary space",
+      "infinite intelligence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1033"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1116": {
+    "summary": "Second conclusion: God's real presence immensely exceeds the infinity of all possible imaginary place, which comes from it as from a prior cause, just as his degree of being exceeds the whole infinite latitude of being.",
+    "claims": [
+      "God's immensity immensely exceeds the infinity of all imaginary place."
+    ],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "infinity",
+      "latitude of being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1018"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1135": {
+    "summary": "Second proof: all possible imaginary place could be reached by repeating a foot of it infinitely; but God's presence is no less immense than his duration, which no such repetition reaches.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "infinity",
+      "eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1116"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1159": {
+    "summary": "Third: either God's immensity is greater than all imaginary place, and then infinitely so, or it is equalled by it, and God could be circumscribed by something imaginary outside himself.",
+    "claims": [
+      "If imaginary place equalled God's immensity God could be circumscribed."
+    ],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "circumscription"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1116"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1191": {
+    "summary": "Fourth: a creature, such as an infinite intelligence, could be present to all imaginary place; if this equalled God's immensity, a creature could be as immense and uncircumscribed as God, which is a contradiction.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "infinite intelligence",
+      "circumscription"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1116",
+        "JRPxXx-de1266-d1e1106"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1215": {
+    "summary": "Adds that the saints whom Lombard cites support this.",
+    "claims": [],
+    "concepts": [
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1116"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1236": {
+    "summary": "Third conclusion: only an immense intelligible place, which is the divine being itself, can measure, circumscribe or equal God's local immensity.",
+    "claims": [
+      "Only the divine being itself is a place equal to God's immensity."
+    ],
+    "concepts": [
+      "divine immensity",
+      "intelligible place"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1116"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1249": {
+    "summary": "God is equalled and measured only in himself, as his eternity is by itself. So he is rightly said to be outside every place, containing and circumscribing it, as Job and Anselm's Proslogion teach, and is described as an infinite intelligible sphere.",
+    "claims": [
+      "God contains and circumscribes every real and imaginary place."
+    ],
+    "concepts": [
+      "divine immensity",
+      "eternity",
+      "infinite sphere"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1236"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1333": {
+    "summary": "So God alone cannot be circumscribed. A created spirit in an infinite imaginary place would still be infinitely short of this, since an infinity reached by repeating what is finite does not pass the limits of a creature.",
+    "claims": [
+      "God alone is uncircumscribable.",
+      "An infinity reached by repeating the finite does not exceed the limits of a creature."
+    ],
+    "concepts": [
+      "circumscription",
+      "infinity",
+      "created spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1236"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1362": {
+    "summary": "Explains how God is really present to imaginary place beyond the world, by surrounding it, as what is measured by eternity is present to whatever is in a lesser duration. Criticizes a recent doctor, not named but probably Bradwardine, for concluding that God is immense and uncircumscribed because he is in an infinite imaginary vacuum: this could belong to many possible creatures, and falls infinitely short of God.",
+    "claims": [
+      "God is present to imaginary place by surrounding it from his own immensity.",
+      "To be in an infinite imaginary vacuum does not make a thing immense or uncircumscribable."
+    ],
+    "concepts": [
+      "divine immensity",
+      "imaginary space",
+      "circumscription",
+      "eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1033",
+        "JRPxXx-de1266-d1e1333"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1440": {
+    "summary": "Ends the article, claiming to have said what he can conceive for now.",
+    "claims": [],
+    "concepts": [
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": []
+    }
+  },
+  "JRPxXx-de1266-Dd1e1455": {
+    "summary": "Asks whether there is more and less presence to the same place. Nothing can become more present to a place where it is, but each thing is present by its whole latitude of being, and so God is immensely present to every place, however small.",
+    "claims": [
+      "What is present to a place is present by its whole latitude of being.",
+      "God is immensely present to every place, however small."
+    ],
+    "concepts": [
+      "intimacy of God to creatures",
+      "presence",
+      "latitude of being",
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e1465",
+        "JRPxXx-de1266-d1e1472",
+        "JRPxXx-de1266-d1e1496",
+        "JRPxXx-de1266-d1e1587",
+        "JRPxXx-de1266-d1e1684",
+        "JRPxXx-de1266-d1e1704",
+        "JRPxXx-de1266-d1e1725",
+        "JRPxXx-de1266-d1e1747",
+        "JRPxXx-de1266-d1e1792",
+        "JRPxXx-de1266-d1e1811",
+        "JRPxXx-de1266-d1e1858",
+        "JRPxXx-de1266-d1e1866",
+        "JRPxXx-de1266-d1e1881"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1465": {
+    "summary": "States the second article: whether there can be more and less presence to the same imaginary place, and whether God's is immense to each.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures",
+      "presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e316"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1472": {
+    "summary": "Sets aside intimacy in the sense of formal or causal containment, which is certainly immense in God, and asks only about real presence as distinct from causality.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures",
+      "divine causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1465"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1496": {
+    "summary": "Reports an opinion that one creature can be more present to a place than another: a body could be in the same place twice over, or by conversion of one spirit into another in the same place, and so more present to it.",
+    "claims": [],
+    "concepts": [
+      "presence",
+      "conversion",
+      "multiple presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1465"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1587": {
+    "summary": "Rejects it. If a thing could become more and more present to the same site, it would change in place while staying in exactly the same site, which is a contradiction. Goes on, in a damaged passage, to infer that what is present by a greater latitude of being is more present. The end seems to contain the second conclusion of the article.",
+    "claims": [
+      "A thing cannot become more present to a place while staying in it."
+    ],
+    "concepts": [
+      "presence",
+      "local motion",
+      "latitude of being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1496"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1684": {
+    "summary": "Third conclusion: a supreme creatable intelligence would be infinitely present to every site with which it coexisted, since it is present by the whole infinite latitude of its being.",
+    "claims": [
+      "What is present to a place is present by its whole latitude of being."
+    ],
+    "concepts": [
+      "presence",
+      "infinite intelligence",
+      "latitude of being"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1587"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1704": {
+    "summary": "Fourth, answering the article: the divine essence is immensely present to every imaginary site, as immensely as it is by its nature, since it is present by its whole immense being. Cites Augustine to Dardanus: wholly in heaven, wholly on earth, and wholly everywhere in himself.",
+    "claims": [
+      "God is immensely present to every place, however small."
+    ],
+    "concepts": [
+      "divine immensity",
+      "intimacy of God to creatures",
+      "omnipresence of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1684"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1725": {
+    "summary": "Second proof: God could not be the form of something by his whole being without being immensely intimate to it as form; so neither can he be essentially present by his whole being without being immensely present.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures",
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1704"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1747": {
+    "summary": "Third: God is more intimate to every place than a creature is, and in what is perfection he exceeds the creature immensely. Shows it by the saints, first by a letter to Marcella, probably Jerome's: the Word was wholly in Christ's body and yet wholly everywhere, more inward than anything.",
+    "claims": [
+      "God is more intimate to every place than any creature is."
+    ],
+    "concepts": [
+      "intimacy of God to creatures",
+      "divine immensity",
+      "incarnation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1704"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1792": {
+    "summary": "Augustine on Genesis: God is not in intervals of place, but is more inward than everything, since all are in him, and more outward, since he is above all.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures",
+      "omnipresence of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1747"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1811": {
+    "summary": "Gregory on Ezekiel: God is wholly everywhere, within and above, outside and below; he sits upon heaven and encloses it in his palm. So God is more intimately present wherever he is than any creature.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures",
+      "omnipresence of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1747"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1858": {
+    "summary": "Last proof, by the opposite: if the conclusion were false, God would be only finitely present to each site.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1704"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1866": {
+    "summary": "Against this: God is immensely present in himself as in his own place, and by his whole being is everywhere; so he is as immensely everywhere as in himself.",
+    "claims": [
+      "God is as immensely present everywhere as he is in himself."
+    ],
+    "concepts": [
+      "divine immensity",
+      "omnipresence of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1858"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1881": {
+    "summary": "And if he were only finitely present in a finite place, he would not be immense in every way, as he would not be in causality if he did not contain every effect immensely.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "divine causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1858"
+      ]
+    }
+  },
+  "JRPxXx-de1266-Dd1e1904": {
+    "summary": "Asks whether God is more intimate by grace than by nature. In sanctification he is really present in himself and not only in a created gift, and would become so if he were not already; but he does not become more intimate, being immensely so already. He is more fully in the just by a new action.",
+    "claims": [
+      "In sanctification God is really present to the soul and not only in a created gift.",
+      "Sanctification does not make God more intimate to the creature.",
+      "God is more fully in the good by more ways of acting and not by greater intimacy."
+    ],
+    "concepts": [
+      "sanctification",
+      "uncreated grace",
+      "intimacy of God to creatures",
+      "mission of the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e1914",
+        "JRPxXx-de1266-d1e1947",
+        "JRPxXx-de1266-d1e2007",
+        "JRPxXx-de1266-d1e2041",
+        "JRPxXx-de1266-d1e2053",
+        "JRPxXx-de1266-d1e2124",
+        "JRPxXx-de1266-d1e2138",
+        "JRPxXx-de1266-d1e2150",
+        "JRPxXx-de1266-d1e2161",
+        "JRPxXx-de1266-d1e2175",
+        "JRPxXx-de1266-d1e2187"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1914": {
+    "summary": "States the third article: whether God's being in a creature by grace is a greater intimacy than his being there by nature alone. Draws on d. 14, following Augustine and Lombard, on a presence that is more than a created gift.",
+    "claims": [],
+    "concepts": [
+      "sanctification",
+      "grace",
+      "intimacy of God to creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e316"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e1947": {
+    "summary": "First conclusion: in sanctification God is present in himself and not only in the created gift. By created charity he is present as an object, as what is loved is present though absent, or a rose in the mind; but he is present also really and in his own being. Pope Leo says that the Spirit came to the apostles by the very presence of his majesty.",
+    "claims": [
+      "In sanctification God is really present to the soul and not only in a created gift."
+    ],
+    "concepts": [
+      "sanctification",
+      "uncreated grace",
+      "charity",
+      "presence as object",
+      "mission of the Holy Spirit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1914"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2007": {
+    "summary": "Otherwise the Spirit's mission would be only a gift by which he is loved, as one loved is sent only as loved; but he was truly sent in the essence in which he is God, whence Augustine concludes that Christ, who gave him, was true God.",
+    "claims": [
+      "The Holy Spirit is sent in his own essence and not only in a gift."
+    ],
+    "concepts": [
+      "mission of the Holy Spirit",
+      "divinity of Christ"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1947"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2041": {
+    "summary": "Second conclusion: if, impossibly, God were not really present to the mind before sanctification, by this he would become so.",
+    "claims": [
+      "Sanctification would by itself make God really present to the soul."
+    ],
+    "concepts": [
+      "sanctification",
+      "presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1947"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2053": {
+    "summary": "Second proof: in sanctification the Holy Spirit becomes the charity of the creature, as shown in dd. 14 and 16, and what informs or acts on a perceiving power must be present to it. So the sanctified have a real coexistence with God from sanctification itself and are truly his temple, and God is, with Augustine, more fully in them. In heaven likewise the blessed have, beyond any created quality, God's presence in his substance.",
+    "claims": [
+      "The Holy Spirit is himself the charity of the sanctified soul.",
+      "In beatitude God is present in his substance and not only through a created quality."
+    ],
+    "concepts": [
+      "sanctification",
+      "charity",
+      "uncreated grace",
+      "beatific vision",
+      "temple of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2041"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2124": {
+    "summary": "Third conclusion: God is not made more intimate to the creature by sanctification, since he is already immensely intimate to everything.",
+    "claims": [
+      "Sanctification does not make God more intimate to the creature."
+    ],
+    "concepts": [
+      "sanctification",
+      "intimacy of God to creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e1914",
+        "JRPxXx-de1266-d1e1704"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2138": {
+    "summary": "Second proof: if God became more intimate, he would change.",
+    "claims": [],
+    "concepts": [
+      "divine immutability",
+      "intimacy of God to creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2124"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2150": {
+    "summary": "Third proof begins: if God became more intimate, it would be because he becomes the form of the mind.",
+    "claims": [],
+    "concepts": [
+      "sanctification",
+      "form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2124"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2161": {
+    "summary": "But informing brings no greater intimacy even among creatures: the accidents in the sacrament are as present to Christ's body as if they informed it, or they would have to move locally in order to inform it.",
+    "claims": [
+      "To inform a thing is not to be more present to it."
+    ],
+    "concepts": [
+      "eucharistic accidents",
+      "form",
+      "presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2150"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2175": {
+    "summary": "Moreover they could so move without informing, and be as intimate to Christ's flesh as if they did.",
+    "claims": [],
+    "concepts": [
+      "eucharistic accidents",
+      "presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2161"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2187": {
+    "summary": "Fourth conclusion: in sanctification the creature gains no new degree or manner of intimacy, but the same intimacy comes to belong to it by a new action. So Augustine means that God is more fully in the good, not by greater intimacy but by more ways of acting; more fully in the blessed than in the just on the way; and most fully in Christ, by the communication of the whole fullness of divinity.",
+    "claims": [
+      "God is more fully in the good by more ways of acting and not by greater intimacy.",
+      "God is most fully in Christ by communicating to him the fullness of divinity."
+    ],
+    "concepts": [
+      "sanctification",
+      "intimacy of God to creatures",
+      "divine action",
+      "beatific vision",
+      "hypostatic union"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2124",
+        "JRPxXx-de1266-d1e2041"
+      ]
+    }
+  },
+  "JRPxXx-de1266-Dd1e2236": {
+    "summary": "Asks whether God's presence follows from his action. It does from his action's being immense; but acting does not of itself require presence, since even natural causes act at a distance and an efficient cause, unlike a form, does not give its own being. Follows Scotus in this, but rejects his denial that God is in imaginary place.",
+    "claims": [
+      "God's action does not of itself make him present to its term.",
+      "An efficient cause need not be present to its effect.",
+      "God's local immensity is prior to his causal immensity."
+    ],
+    "concepts": [
+      "action at a distance",
+      "formal and efficient causality",
+      "divine immensity",
+      "imaginary space"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e2244",
+        "JRPxXx-de1266-d1e2249",
+        "JRPxXx-de1266-d1e2269",
+        "JRPxXx-de1266-d1e2288",
+        "JRPxXx-de1266-d1e2345",
+        "JRPxXx-de1266-d1e2357",
+        "JRPxXx-de1266-d1e2384",
+        "JRPxXx-de1266-d1e2418",
+        "JRPxXx-de1266-d1e2451",
+        "JRPxXx-de1266-d1e2491",
+        "JRPxXx-de1266-d1e2518",
+        "JRPxXx-de1266-d1e2545",
+        "JRPxXx-de1266-d1e2565",
+        "JRPxXx-de1266-d1e2597",
+        "JRPxXx-de1266-d1e2616",
+        "JRPxXx-de1266-d1e2627",
+        "JRPxXx-de1266-d1e2647",
+        "JRPxXx-de1266-d1e2697",
+        "JRPxXx-de1266-d1e2757",
+        "JRPxXx-de1266-d1e2797",
+        "JRPxXx-de1266-d1e2812",
+        "JRPxXx-de1266-d1e2836",
+        "JRPxXx-de1266-d1e2848",
+        "JRPxXx-de1266-d1e2856",
+        "JRPxXx-de1266-d1e2866"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2244": {
+    "summary": "States the fourth article: whether God's presence to place can be inferred from his action outside himself.",
+    "claims": [],
+    "concepts": [
+      "action at a distance",
+      "omnipresence of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e316"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2249": {
+    "summary": "In one sense the answer is plainly yes: from God's independent and immense action one infers an immense power, an immense being, and so immensity in duration and place.",
+    "claims": [
+      "God's immensity can be inferred from his immense action."
+    ],
+    "concepts": [
+      "divine immensity",
+      "divine action"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2244"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2269": {
+    "summary": "In another sense it asks whether acting as such requires the agent's essential presence to its term, so that God is present to a thing because he makes or conserves it.",
+    "claims": [],
+    "concepts": [
+      "action at a distance",
+      "presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2244"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2288": {
+    "summary": "First conclusion: God's presence to creatures is causal, but if, impossibly, he could cause nothing outside himself, he would still be immense in place, since he is immense in his essential being before he is as cause; as he would still be eternal.",
+    "claims": [
+      "God would be immense in place even if he could cause nothing outside himself."
+    ],
+    "concepts": [
+      "divine immensity",
+      "divine causality",
+      "eternity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2269"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2345": {
+    "summary": "Second: God's local immensity is naturally prior to his causal immensity.",
+    "claims": [
+      "God's local immensity is prior to his causal immensity."
+    ],
+    "concepts": [
+      "divine immensity",
+      "divine causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2288"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2357": {
+    "summary": "Third: if, impossibly, God were immense in causality and not in place, no action of his would make him really present to its term. An effect need only be contained in the power of its cause, and no finite distance can weaken an immense agent.",
+    "claims": [
+      "God's action does not of itself make him present to its term.",
+      "No finite distance can weaken an infinite agent."
+    ],
+    "concepts": [
+      "action at a distance",
+      "divine causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2269"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2384": {
+    "summary": "Second proof: a second cause acts more weakly at a distance because its power is limited; an unlimited cause acts as strongly on the distant as on the near.",
+    "claims": [
+      "An unlimited cause acts as strongly at a distance as near at hand."
+    ],
+    "concepts": [
+      "action at a distance",
+      "second causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2357"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2418": {
+    "summary": "Third: if the first cause were only where the sun is, it could do on earth what the sun does. For either the sun by its own power has some influence on the distant effect, and then action at a distance is possible, or it has none.",
+    "claims": [],
+    "concepts": [
+      "action at a distance",
+      "celestial influence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2357"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2451": {
+    "summary": "If the sun has some influence, its power need only be infinite for it to act alone; if it has none, its destruction would make no difference as long as the causes in between were conserved, which is impossible.",
+    "claims": [],
+    "concepts": [
+      "action at a distance",
+      "celestial influence",
+      "second causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2418"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2491": {
+    "summary": "Moreover a luminous body would light a distant medium as strongly as a near one, if each part were lit only by the next. To say that light is weaker because it is further from its source does not help those who hold that the source acts only on the point next to it.",
+    "claims": [],
+    "concepts": [
+      "light",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2418"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2518": {
+    "summary": "Nor could a luminous body do anything by its own power, since any part of the medium that it lit would have to be immediate to it, which is impossible in a continuum. So it can act at a distance.",
+    "claims": [
+      "Natural agents act immediately at a distance."
+    ],
+    "concepts": [
+      "light",
+      "action at a distance",
+      "continuum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2491"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2545": {
+    "summary": "Second main proof: if God were immense in causality but only at one point, there would still be infinite imaginary place, since it rests on his infinite power to make place; so some place would be further from God than another and yet come immediately from him.",
+    "claims": [],
+    "concepts": [
+      "imaginary space",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2357"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2565": {
+    "summary": "Cites Scotus, d. 37, for the same conclusion. Though some of his arguments assume what is false, one is good enough: a second cause such as the sun produces substantial forms in the earth without a quality as medium, since no quality can produce a substance; so the first cause could act where it was not.",
+    "claims": [
+      "Scotus rightly argues that God's action does not prove his presence."
+    ],
+    "concepts": [
+      "action at a distance",
+      "substantial generation",
+      "substance and accident"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2357"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2597": {
+    "summary": "Reports a first reply to Scotus: the first cause is less limited but more necessary to its effect, so that in its absence the effect would at once cease, as water loses its shape when what holds it is gone.",
+    "claims": [],
+    "concepts": [
+      "conservation in being",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2565"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2616": {
+    "summary": "Rejects it: if weaker causality does not need real presence to conserve an effect, stronger causality needs it even less.",
+    "claims": [],
+    "concepts": [
+      "conservation in being",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2597"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2627": {
+    "summary": "Second: if real presence as such is not causal, it adds nothing to the first cause's conserving; if it does, this would hold rather of a limited cause than of an immense one.",
+    "claims": [
+      "Real presence is not what makes a cause conserve its effect."
+    ],
+    "concepts": [
+      "conservation in being",
+      "presence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2597"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2647": {
+    "summary": "Third: the reply rests on a false image, as if God were the form of what he conserves. A form must be present to its subject because it gives it its own being; an efficient cause does not give its own being, and so need not be present. God would have to be present only if he were in some way the act of the creature, as in the vital change of the mind or the union in Christ.",
+    "claims": [
+      "A form must be present to what it informs, but an efficient cause need not be present to its effect."
+    ],
+    "concepts": [
+      "formal and efficient causality",
+      "action at a distance",
+      "hypostatic union"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2597"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2697": {
+    "summary": "Reports another doctor's reply to Scotus, that a quality can immediately produce substance, since for Aristotle one change leads to both. Rejects it: containing by perfection is prior to containing as cause, in creatures as in God, so that quality, being less perfect than substance, cannot contain it as a cause.",
+    "claims": [
+      "What is less perfect cannot contain the more perfect as its cause.",
+      "A quality cannot by its own power produce a substance."
+    ],
+    "concepts": [
+      "substance and accident",
+      "containment by perfection",
+      "divine causality"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2565"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2757": {
+    "summary": "Rejects Scotus's other arguments, which suppose that God was nowhere before the world, is only in the world and creates somewhere before he is there. They have one root and are false. Those who hold them must fall into the article condemned by Bishop Stephen of Paris, that God cannot move the heaven in a straight line, since for them there is no place but a real one.",
+    "claims": [
+      "God was in imaginary place before the world and is outside it now.",
+      "To deny imaginary place leads to the condemned view that God cannot move the heaven in a straight line."
+    ],
+    "concepts": [
+      "imaginary space",
+      "Condemnation of 1277",
+      "local motion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2565",
+        "JRPxXx-de1266-d1e880"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2797": {
+    "summary": "It would be strange if an angel in a place a foot long were nowhere once God destroyed all place, though it had not moved.",
+    "claims": [],
+    "concepts": [
+      "angels",
+      "imaginary space"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2757"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2812": {
+    "summary": "Even if the dispute is about words, they must grant that an angel alone would be so placed that other things, if made, would be nearer to it or further away; and in this sense imaginary place must be posited. God is in infinite imaginary place, and was before the world where the world is; how properly this is said matters less than the thing.",
+    "claims": [
+      "Imaginary place is needed to explain possible distances where there is no body."
+    ],
+    "concepts": [
+      "imaginary space",
+      "angels",
+      "distance",
+      "theological language"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2797"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2836": {
+    "summary": "Announces corollaries from the third conclusion.",
+    "claims": [],
+    "concepts": [
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2357"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2848": {
+    "summary": "First: a second cause can act at a distance by its own power.",
+    "claims": [
+      "A second cause can act at a distance by its own power."
+    ],
+    "concepts": [
+      "action at a distance",
+      "second causes"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2836"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2856": {
+    "summary": "Second: a cause could grow in strength so that, while moving away, it acted on the same thing with the same strength.",
+    "claims": [],
+    "concepts": [
+      "action at a distance",
+      "intension of forms"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2836"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2866": {
+    "summary": "Third: an infinite second cause, if there were one, could act alone at any finite distance. Concludes that the question is to be affirmed.",
+    "claims": [
+      "The divine essence alone is by nature immense in respect of place."
+    ],
+    "concepts": [
+      "action at a distance",
+      "infinity",
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e2836",
+        "JRPxXx-de1266-d1e109"
+      ]
+    }
+  },
+  "JRPxXx-de1266-Dd1e2886": {
+    "summary": "Answers the four opening arguments by reference to the four articles: the first is granted, the others are denied.",
+    "claims": [],
+    "concepts": [
+      "divine immensity",
+      "intimacy of God to creatures",
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "replies to the principal arguments",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "JRPxXx-de1266-d1e2891",
+        "JRPxXx-de1266-d1e2901",
+        "JRPxXx-de1266-d1e2907",
+        "JRPxXx-de1266-d1e2915"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2891": {
+    "summary": "Reply to 1: grants the argument, which supports his view.",
+    "claims": [],
+    "concepts": [
+      "imaginary space",
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e133"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2901": {
+    "summary": "Reply to 2: denies the premise, by the second article.",
+    "claims": [],
+    "concepts": [
+      "divine immensity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e180",
+        "JRPxXx-de1266-d1e1704"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2907": {
+    "summary": "Reply to 3: refers to the third article.",
+    "claims": [],
+    "concepts": [
+      "intimacy of God to creatures"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e212",
+        "JRPxXx-de1266-d1e2187"
+      ]
+    }
+  },
+  "JRPxXx-de1266-d1e2915": {
+    "summary": "Reply to 4: denies the inference that was proved, by the fourth article.",
+    "claims": [],
+    "concepts": [
+      "action at a distance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "JRPxXx-de1266-d1e234",
+        "JRPxXx-de1266-d1e2357"
+      ]
+    }
+  }
+}
